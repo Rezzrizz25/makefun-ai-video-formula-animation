@@ -1,0 +1,8 @@
+TEMPLATE: [STYLE][CHAR sheet+seed+ref][ACTION][CAMERA][LIGHT][SOUND][MOTION]. Same order; change only ACTION+CAMERA.
+WORKFLOW: 1 Sheet. 2 Ref image, seed 42, freeze it. 3 Prompt/scene. 4 Video/scene, same seed+ref. 5 Voice/character, reused. 6 Mix SFX+music. 7 Frame 1 vs ref; drift=regenerate.
+TOOLS: Midjourney (ref), Runway Gen-4 (video), ElevenLabs (voice), CapCut (edit).
+CHARACTER LOCK: Milo: small orange tabby, big green eyes, blue knitted scarf. Same words+seed 42+ref in every prompt.
+SOUND LOCK: one voice/character; rain -18dB, piano 70BPM, Milo's meow = same ElevenLabs voice.
+QUALITY LOCK: 9:16, 24fps, Pixar-style 3D, soft warm light, motion 5/10, no shake.
+MILO — RAIN LANTERN: S1 Milo walks alone in gentle rain, lantern unlit, dolly-in. S2 Lantern glows warm gold, rain turns to sparkles, close-up. S3 Milo shares the light with friends under one big umbrella.
+CARRY-OVER: ref, seed 42, style, voices travel scene to scene; last frame of N = first frame of N+1.
